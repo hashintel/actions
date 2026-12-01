@@ -4,6 +4,10 @@ description: Put a centrally pinned Renovate on PATH, including its config valid
 # The version lives in this directory's package-lock.json, which Renovate keeps
 # up to date itself. `$/` materialises this directory at the running commit, so
 # a caller in another repository gets the same pin without a checkout.
+#
+# `overrides` in package.json lifts `minimatch` to a patched 11.x for Renovate
+# itself and for its exact pin of `editorconfig`. Drop each entry once
+# Renovate's own pins resolve that version or later.
 runs:
   using: composite
   steps:

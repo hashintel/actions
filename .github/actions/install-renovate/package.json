@@ -2,5 +2,13 @@
   "private": true,
   "devDependencies": {
     "renovate": "45.6.6"
+  },
+  "overrides": {
+    "renovate": {
+      "minimatch@11": "^11.0.10",
+      "editorconfig": {
+        "minimatch": "^11.0.10"
+      }
+    }
   }
 }
