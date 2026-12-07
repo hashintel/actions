@@ -1,7 +1,7 @@
 {
   "private": true,
   "devDependencies": {
-    "renovate": "45.6.6"
+    "renovate": "45.14.2"
   },
   "overrides": {
     "renovate": {
@@ -12,8 +12,14 @@
       "cacache": {
         "glob": "^14.0.6"
       },
-      "rimraf@5": {
+      "rimraf": {
         "glob": "^14.0.6"
+      },
+      "@yarnpkg/core": {
+        "tar": "^8.0.2"
+      },
+      "node-gyp": {
+        "tar": "^8.0.2"
       }
     }
   }

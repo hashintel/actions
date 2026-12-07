@@ -6,9 +6,12 @@ description: Put a centrally pinned Renovate on PATH, including its config valid
 # a caller in another repository gets the same pin without a checkout.
 #
 # `overrides` in package.json lifts `minimatch` to a patched 11.x for Renovate
-# and its exact pin of `editorconfig`, and `glob` to 14.x for its exact pin of
-# `cacache` and for the `rimraf` 5 under `gaxios`. Drop each entry once
-# Renovate's own pins resolve those versions or later.
+# and its exact pin of `editorconfig`, `glob` to 14.x for its exact pin of
+# `cacache` and for the `rimraf` copies under `gaxios` and `bunyan`, and `tar`
+# to 8.x for its exact pin of `@yarnpkg/core` and for `node-gyp`. The tarball
+# helpers in `@yarnpkg/core` fail on `tar` 8, and Renovate imports only its
+# `miscUtils` and `structUtils`. Drop each entry once Renovate's own pins
+# resolve those versions or later.
 runs:
   using: composite
   steps:
