@@ -196,7 +196,7 @@ jobs:
       - name: Install Renovate
         uses: $/.github/actions/install-renovate
 
-      - name: Download renovate cache
+      - name: Download Renovate cache
         uses: dawidd6/action-download-artifact@v28
         if: ${{ env.repo_cache != 'disabled' }}
         with:
@@ -204,7 +204,7 @@ jobs:
           path: cache-download
           if_no_artifact_found: warn
 
-      - name: Extract renovate cache
+      - name: Extract Renovate cache
         if: ${{ env.repo_cache != 'disabled' }}
         run: |
           if [ ! -d cache-download ]; then
@@ -228,11 +228,11 @@ jobs:
           RENOVATE_IGNORE_SCRIPTS: "true"
         run: renovate
 
-      - name: Compress renovate cache
+      - name: Compress Renovate cache
         if: ${{ env.dry_run == 'disabled' && env.repo_cache != 'disabled' }}
         run: tar -czvf renovate_cache.tar.gz -C /tmp/renovate/cache/renovate/repository .
 
-      - name: Upload renovate cache
+      - name: Upload Renovate cache
         uses: actions/upload-artifact@v7.0.2
         if: ${{ env.dry_run == 'disabled' && env.repo_cache != 'disabled' }}
         with:
