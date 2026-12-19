@@ -28,8 +28,6 @@
   },
   "rebaseWhen": "conflicted",
   "semanticCommits": "disabled",
-  "schedule": ["before 4am every weekday", "every weekend"],
-  "automergeSchedule": ["before 4am every weekday", "every weekend"],
   "assigneesFromCodeOwners": true,
   "prConcurrentLimit": 25,
   "branchConcurrentLimit": 0,
@@ -43,8 +41,7 @@
       "commitMessageTopic": "GitHub Action `{{depName}}`",
       "additionalBranchPrefix": "gha/",
       "pinDigests": true,
-      "assignees": ["TimDiekmann", "indietyp"],
-      "schedule": ["before 2am on saturday"]
+      "assignees": ["TimDiekmann", "indietyp"]
     },
     {
       "description": "Automatically bump the org's own reusable-workflow pins without dashboard approval",
@@ -52,8 +49,7 @@
       "matchPackageNames": ["hashintel/actions"],
       "matchUpdateTypes": ["digest"],
       "dependencyDashboardApproval": false,
-      "minimumReleaseAge": "0 days",
-      "schedule": ["at any time"]
+      "minimumReleaseAge": "0 days"
     },
     {
       "matchManagers": ["docker-compose", "dockerfile"],
@@ -326,7 +322,7 @@
       "commitMessageTopic": "Rust toolchains",
       "reviewers": ["team:infra"],
       "dependencyDashboardApproval": false,
-      "schedule": ["* 1-4 * * 6"],
+      "schedule": ["on saturday"],
       "assignees": ["TimDiekmann", "indietyp"],
       "minimumReleaseAge": "0 days"
     },
