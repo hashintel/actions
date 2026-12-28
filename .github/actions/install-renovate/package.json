@@ -1,7 +1,7 @@
 {
   "private": true,
   "devDependencies": {
-    "renovate": "45.14.2"
+    "renovate": "45.47.3"
   },
   "overrides": {
     "renovate": {
